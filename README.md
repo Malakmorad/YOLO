@@ -59,7 +59,7 @@ pip install -r requirements.txt
 
 ## Results
 
-<!-- Add your real results here (mAP50, mAP50-95, precision, recall, sample images). -->
+<The project demonstrates the effectiveness of YOLOv8 for detecting persons and PPE items. Results include high-confidence detections for various safety equipment in real-world images.. -->
 
 ## License
 
