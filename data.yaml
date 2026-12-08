@@ -1,0 +1,15 @@
+path: dataset
+train: images/train
+val: images/val
+
+names:
+  0: Person
+  1: Hard-hat
+  2: Gloves
+  3: Mask
+  4: Glasses
+  5: Boots
+  6: Vest
+  7: PPE-suit
+  8: Ear-protector
+  9: Safety-harness
